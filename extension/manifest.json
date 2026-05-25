@@ -1,0 +1,67 @@
+{
+  "manifest_version": 3,
+  "name": "Saver",
+  "version": "1.0.0",
+  "description": "Find similar fashion items at lower prices on any supported shopping site.",
+
+  "permissions": ["activeTab", "scripting", "storage"],
+
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "*://www.anthropologie.com/*",
+    "*://www2.hm.com/*",
+    "*://www.uniqlo.com/*",
+    "*://www.zara.com/*",
+    "*://www.freepeople.com/*",
+    "*://www.madewell.com/*",
+    "*://www.urbanoutfitters.com/*",
+    "*://www.asos.com/*",
+    "*://www.thereformation.com/*",
+    "*://www.nordstrom.com/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.anthropologie.com/*",
+        "*://www2.hm.com/*",
+        "*://www.uniqlo.com/*",
+        "*://www.zara.com/*",
+        "*://www.freepeople.com/*",
+        "*://www.madewell.com/*",
+        "*://www.urbanoutfitters.com/*",
+        "*://www.asos.com/*",
+        "*://www.thereformation.com/*",
+        "*://www.nordstrom.com/*"
+      ],
+      "js": [
+        "content/sites/generic.js",
+        "content/sites/anthropologie.js",
+        "content/sites/hm.js",
+        "content/sites/uniqlo.js",
+        "content/content.js"
+      ],
+      "css": ["panel/panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "background": {
+    "service_worker": "background/service_worker.js"
+  },
+
+  "action": {
+    "default_title": "Saver",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

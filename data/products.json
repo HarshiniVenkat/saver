@@ -1,0 +1,2417 @@
+[
+  {
+    "id": "anthropologie-001",
+    "title": "Ruched Back Tank Top",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 68.0,
+    "image_url": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "tank",
+      "ruched",
+      "feminine",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Ruched+Back+Tank+Top"
+  },
+  {
+    "id": "anthropologie-002",
+    "title": "Embroidered Peasant Blouse",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 88.0,
+    "image_url": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "embroidered",
+      "peasant",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Embroidered+Peasant+Blouse"
+  },
+  {
+    "id": "anthropologie-003",
+    "title": "Linen Blend Button-Down Shirt",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 78.0,
+    "image_url": "https://images.unsplash.com/photo-1541101767792-f9b2b1c4f127?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "button-down",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Linen+Blend+Button-Down+Shirt"
+  },
+  {
+    "id": "anthropologie-004",
+    "title": "Floral Smocked Crop Top",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 58.0,
+    "image_url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "floral",
+      "smocked",
+      "cropped",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Floral+Smocked+Crop+Top"
+  },
+  {
+    "id": "anthropologie-005",
+    "title": "Eyelet Trim Cami",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 48.0,
+    "image_url": "https://images.unsplash.com/photo-1520367445093-50dc08a59d9d?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cami",
+      "eyelet",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Eyelet+Trim+Cami"
+  },
+  {
+    "id": "anthropologie-006",
+    "title": "Puff Sleeve Poplin Blouse",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 78.0,
+    "image_url": "https://images.unsplash.com/photo-1622290317891-476e45ca9fd7?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "puff-sleeve",
+      "poplin",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Puff+Sleeve+Poplin+Blouse"
+  },
+  {
+    "id": "anthropologie-007",
+    "title": "Wrap Tie-Front Top",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 68.0,
+    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "wrap",
+      "tie-front",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Wrap+Tie-Front+Top"
+  },
+  {
+    "id": "anthropologie-008",
+    "title": "Ribbed Scoop-Neck Tank",
+    "brand": "Anthropologie",
+    "category": "top",
+    "price": 44.0,
+    "image_url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ribbed",
+      "scoop-neck",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Ribbed+Scoop-Neck+Tank"
+  },
+  {
+    "id": "anthropologie-009",
+    "title": "Floral Midi Wrap Dress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 148.0,
+    "image_url": "https://images.unsplash.com/photo-1496747611176-887a3f878dc6?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "floral",
+      "wrap",
+      "midi",
+      "feminine",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Floral+Midi+Wrap+Dress"
+  },
+  {
+    "id": "anthropologie-010",
+    "title": "Eyelet Maxi Dress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 168.0,
+    "image_url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "eyelet",
+      "maxi",
+      "boho",
+      "summer",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Eyelet+Maxi+Dress"
+  },
+  {
+    "id": "anthropologie-011",
+    "title": "Lace-Trim Slip Dress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 128.0,
+    "image_url": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "lace",
+      "slip",
+      "midi",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Lace-Trim+Slip+Dress"
+  },
+  {
+    "id": "anthropologie-012",
+    "title": "Tiered Floral Mini Dress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 118.0,
+    "image_url": "https://images.unsplash.com/photo-1566174353-7b7bac5543b0?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "tiered",
+      "floral",
+      "mini",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Tiered+Floral+Mini+Dress"
+  },
+  {
+    "id": "anthropologie-013",
+    "title": "Smocked Midi Sundress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 138.0,
+    "image_url": "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "smocked",
+      "midi",
+      "summer",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Smocked+Midi+Sundress"
+  },
+  {
+    "id": "anthropologie-014",
+    "title": "Printed Wrap Maxi Dress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 158.0,
+    "image_url": "https://images.unsplash.com/photo-1594938298603-de1b5af12d9e?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "printed",
+      "wrap",
+      "maxi",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Printed+Wrap+Maxi+Dress"
+  },
+  {
+    "id": "anthropologie-015",
+    "title": "Velvet Midi Dress",
+    "brand": "Anthropologie",
+    "category": "dress",
+    "price": 178.0,
+    "image_url": "https://images.unsplash.com/photo-1485462537746-965f3b7f9ade?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "velvet",
+      "midi",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Velvet+Midi+Dress"
+  },
+  {
+    "id": "anthropologie-016",
+    "title": "High-Rise Wide-Leg Jeans",
+    "brand": "Anthropologie",
+    "category": "jeans",
+    "price": 98.0,
+    "image_url": "https://images.unsplash.com/photo-1551232864-3f0890e1777a?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "high-waist",
+      "wide-leg",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=High-Rise+Wide-Leg+Jeans"
+  },
+  {
+    "id": "anthropologie-017",
+    "title": "Slim Straight Jeans",
+    "brand": "Anthropologie",
+    "category": "jeans",
+    "price": 88.0,
+    "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "straight-fit",
+      "slim",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Slim+Straight+Jeans"
+  },
+  {
+    "id": "anthropologie-018",
+    "title": "High-Rise Flare Jeans",
+    "brand": "Anthropologie",
+    "category": "jeans",
+    "price": 98.0,
+    "image_url": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "high-waist",
+      "flare",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=High-Rise+Flare+Jeans"
+  },
+  {
+    "id": "anthropologie-019",
+    "title": "Linen Wide-Leg Pants",
+    "brand": "Anthropologie",
+    "category": "pants",
+    "price": 118.0,
+    "image_url": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "wide-leg",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Linen+Wide-Leg+Pants"
+  },
+  {
+    "id": "anthropologie-020",
+    "title": "High-Waisted Trousers",
+    "brand": "Anthropologie",
+    "category": "pants",
+    "price": 108.0,
+    "image_url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "high-waist",
+      "tailored",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=High-Waisted+Trousers"
+  },
+  {
+    "id": "anthropologie-021",
+    "title": "Pleated Wide-Leg Trousers",
+    "brand": "Anthropologie",
+    "category": "pants",
+    "price": 128.0,
+    "image_url": "https://images.unsplash.com/photo-1634380558788-1e44d63c0c26?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "pleated",
+      "wide-leg",
+      "tailored",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Pleated+Wide-Leg+Trousers"
+  },
+  {
+    "id": "anthropologie-022",
+    "title": "Tiered Maxi Skirt",
+    "brand": "Anthropologie",
+    "category": "skirt",
+    "price": 98.0,
+    "image_url": "https://images.unsplash.com/photo-1526434426615-1abe81efcb0b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "tiered",
+      "maxi",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Tiered+Maxi+Skirt"
+  },
+  {
+    "id": "anthropologie-023",
+    "title": "Floral Midi Skirt",
+    "brand": "Anthropologie",
+    "category": "skirt",
+    "price": 88.0,
+    "image_url": "https://images.unsplash.com/photo-1504198458649-f9a6a4ae4438?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "floral",
+      "midi",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Floral+Midi+Skirt"
+  },
+  {
+    "id": "anthropologie-024",
+    "title": "Lace-Trim Midi Skirt",
+    "brand": "Anthropologie",
+    "category": "skirt",
+    "price": 108.0,
+    "image_url": "https://images.unsplash.com/photo-1620231450703-9b5b5e9e54b4?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "lace",
+      "midi",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Lace-Trim+Midi+Skirt"
+  },
+  {
+    "id": "anthropologie-025",
+    "title": "Pleated Mini Skirt",
+    "brand": "Anthropologie",
+    "category": "skirt",
+    "price": 68.0,
+    "image_url": "https://images.unsplash.com/photo-1583496661160-6d6328e26e04?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "pleated",
+      "mini",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Pleated+Mini+Skirt"
+  },
+  {
+    "id": "anthropologie-026",
+    "title": "Denim Midi Skirt",
+    "brand": "Anthropologie",
+    "category": "skirt",
+    "price": 78.0,
+    "image_url": "https://images.unsplash.com/photo-1614251049846-9e0b5b2e5b3c?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "denim",
+      "midi",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Denim+Midi+Skirt"
+  },
+  {
+    "id": "anthropologie-027",
+    "title": "Open-Weave Cardigan",
+    "brand": "Anthropologie",
+    "category": "cardigan",
+    "price": 98.0,
+    "image_url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "open-weave",
+      "cardigan",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Open-Weave+Cardigan"
+  },
+  {
+    "id": "anthropologie-028",
+    "title": "Cozy Textured Cardigan",
+    "brand": "Anthropologie",
+    "category": "cardigan",
+    "price": 118.0,
+    "image_url": "https://images.unsplash.com/photo-1555689502-c4b22b7c5b36?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "textured",
+      "cardigan",
+      "cozy",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Cozy+Textured+Cardigan"
+  },
+  {
+    "id": "anthropologie-029",
+    "title": "Chunky Knit Sweater",
+    "brand": "Anthropologie",
+    "category": "sweater",
+    "price": 128.0,
+    "image_url": "https://images.unsplash.com/photo-1608083825318-7e94b7e0ddca?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "chunky",
+      "knit",
+      "oversized",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Chunky+Knit+Sweater"
+  },
+  {
+    "id": "anthropologie-030",
+    "title": "Embroidered Pullover Sweater",
+    "brand": "Anthropologie",
+    "category": "sweater",
+    "price": 108.0,
+    "image_url": "https://images.unsplash.com/photo-1621072630638-3b56a35b8ef9?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "embroidered",
+      "pullover",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Embroidered+Pullover+Sweater"
+  },
+  {
+    "id": "anthropologie-031",
+    "title": "Linen Blazer",
+    "brand": "Anthropologie",
+    "category": "jacket",
+    "price": 148.0,
+    "image_url": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "blazer",
+      "linen",
+      "tailored",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Linen+Blazer"
+  },
+  {
+    "id": "anthropologie-032",
+    "title": "Denim Jacket with Embroidery",
+    "brand": "Anthropologie",
+    "category": "jacket",
+    "price": 118.0,
+    "image_url": "https://images.unsplash.com/photo-1588099936885-42b5ad5f4b28?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "denim",
+      "embroidered",
+      "boho",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Denim+Jacket+with+Embroidery"
+  },
+  {
+    "id": "anthropologie-033",
+    "title": "Floral Print Blazer",
+    "brand": "Anthropologie",
+    "category": "jacket",
+    "price": 158.0,
+    "image_url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "blazer",
+      "floral",
+      "printed",
+      "women"
+    ],
+    "product_url": "https://www.anthropologie.com/search?search=Floral+Print+Blazer"
+  },
+  {
+    "id": "hm-001",
+    "title": "High Waist Straight Jeans",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "high-waist",
+      "straight-fit",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=High+Waist+Straight+Jeans"
+  },
+  {
+    "id": "hm-002",
+    "title": "Flare High Waist Jeans",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "high-waist",
+      "flare",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Flare+High+Waist+Jeans"
+  },
+  {
+    "id": "hm-003",
+    "title": "Skinny High Waist Jeans",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "skinny",
+      "high-waist",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Skinny+High+Waist+Jeans"
+  },
+  {
+    "id": "hm-004",
+    "title": "Loose Fit Jeans",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1594938298603-de1b5af12d9e?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "loose",
+      "straight-fit",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Loose+Fit+Jeans"
+  },
+  {
+    "id": "hm-005",
+    "title": "Mom Jeans High Waist",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 27.99,
+    "image_url": "https://images.unsplash.com/photo-1548036161-f30a0adb8e3a?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "mom-fit",
+      "high-waist",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Mom+Jeans+High+Waist"
+  },
+  {
+    "id": "hm-006",
+    "title": "Cropped Wide Leg Jeans",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "wide-leg",
+      "cropped",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Cropped+Wide+Leg+Jeans"
+  },
+  {
+    "id": "hm-007",
+    "title": "Straight Regular Jeans",
+    "brand": "H&M",
+    "category": "jeans",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "straight-fit",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Straight+Regular+Jeans"
+  },
+  {
+    "id": "hm-008",
+    "title": "Wide Leg Linen Trousers",
+    "brand": "H&M",
+    "category": "pants",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1545291730-faff8ca1d4b0?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "wide-leg",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Wide+Leg+Linen+Trousers"
+  },
+  {
+    "id": "hm-009",
+    "title": "High Waist Crepe Trousers",
+    "brand": "H&M",
+    "category": "pants",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1509551932677-9f4ead60f8df?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "high-waist",
+      "crepe",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=High+Waist+Crepe+Trousers"
+  },
+  {
+    "id": "hm-010",
+    "title": "Satin-Finish Trousers",
+    "brand": "H&M",
+    "category": "pants",
+    "price": 27.99,
+    "image_url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "satin",
+      "wide-leg",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Satin-Finish+Trousers"
+  },
+  {
+    "id": "hm-011",
+    "title": "Tailored Cigarette Trousers",
+    "brand": "H&M",
+    "category": "pants",
+    "price": 32.99,
+    "image_url": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "tailored",
+      "slim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Tailored+Cigarette+Trousers"
+  },
+  {
+    "id": "hm-012",
+    "title": "Jersey Joggers",
+    "brand": "H&M",
+    "category": "pants",
+    "price": 17.99,
+    "image_url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "jogger",
+      "jersey",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Jersey+Joggers"
+  },
+  {
+    "id": "hm-013",
+    "title": "Floral Print Wrap Dress",
+    "brand": "H&M",
+    "category": "dress",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1550639525-c97d455acf70?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "floral",
+      "wrap",
+      "midi",
+      "printed",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Floral+Print+Wrap+Dress"
+  },
+  {
+    "id": "hm-014",
+    "title": "Ribbed Jersey Dress",
+    "brand": "H&M",
+    "category": "dress",
+    "price": 19.99,
+    "image_url": "https://images.unsplash.com/photo-1594938298603-de1b5af12d9e?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ribbed",
+      "jersey",
+      "mini",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Ribbed+Jersey+Dress"
+  },
+  {
+    "id": "hm-015",
+    "title": "Linen Blend Shirt Dress",
+    "brand": "H&M",
+    "category": "dress",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1485462537746-965f3b7f9ade?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "shirt-dress",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Linen+Blend+Shirt+Dress"
+  },
+  {
+    "id": "hm-016",
+    "title": "Satin Slip Dress",
+    "brand": "H&M",
+    "category": "dress",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "satin",
+      "slip",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Satin+Slip+Dress"
+  },
+  {
+    "id": "hm-017",
+    "title": "Smocked Midi Dress",
+    "brand": "H&M",
+    "category": "dress",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1496747611176-887a3f878dc6?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "smocked",
+      "midi",
+      "flowy",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Smocked+Midi+Dress"
+  },
+  {
+    "id": "hm-018",
+    "title": "Off-Shoulder Mini Dress",
+    "brand": "H&M",
+    "category": "dress",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "off-shoulder",
+      "mini",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Off-Shoulder+Mini+Dress"
+  },
+  {
+    "id": "hm-019",
+    "title": "Linen Mini Skirt",
+    "brand": "H&M",
+    "category": "skirt",
+    "price": 19.99,
+    "image_url": "https://images.unsplash.com/photo-1601924638-d33e0d9c3453?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "mini",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Linen+Mini+Skirt"
+  },
+  {
+    "id": "hm-020",
+    "title": "Pleated Midi Skirt",
+    "brand": "H&M",
+    "category": "skirt",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1559551409-dadc959f76b8?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "pleated",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Pleated+Midi+Skirt"
+  },
+  {
+    "id": "hm-021",
+    "title": "Wrap Midi Skirt",
+    "brand": "H&M",
+    "category": "skirt",
+    "price": 22.99,
+    "image_url": "https://images.unsplash.com/photo-1594938298603-de1b5af12d9e?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "wrap",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Wrap+Midi+Skirt"
+  },
+  {
+    "id": "hm-022",
+    "title": "Denim Mini Skirt",
+    "brand": "H&M",
+    "category": "skirt",
+    "price": 22.99,
+    "image_url": "https://images.unsplash.com/photo-1526434426615-1abe81efcb0b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "mini",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Denim+Mini+Skirt"
+  },
+  {
+    "id": "hm-023",
+    "title": "Oversized Cotton T-Shirt",
+    "brand": "H&M",
+    "category": "top",
+    "price": 9.99,
+    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "oversized",
+      "cotton",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Oversized+Cotton+T-Shirt"
+  },
+  {
+    "id": "hm-024",
+    "title": "Linen Blend Shirt",
+    "brand": "H&M",
+    "category": "top",
+    "price": 17.99,
+    "image_url": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "shirt",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Linen+Blend+Shirt"
+  },
+  {
+    "id": "hm-025",
+    "title": "Ribbed Cami Top",
+    "brand": "H&M",
+    "category": "top",
+    "price": 9.99,
+    "image_url": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ribbed",
+      "cami",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Ribbed+Cami+Top"
+  },
+  {
+    "id": "hm-026",
+    "title": "Printed Satin Blouse",
+    "brand": "H&M",
+    "category": "top",
+    "price": 22.99,
+    "image_url": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "printed",
+      "satin",
+      "blouse",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Printed+Satin+Blouse"
+  },
+  {
+    "id": "hm-027",
+    "title": "Cropped Tie-Front Top",
+    "brand": "H&M",
+    "category": "top",
+    "price": 14.99,
+    "image_url": "https://images.unsplash.com/photo-1541101767792-f9b2b1c4f127?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cropped",
+      "tie-front",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Cropped+Tie-Front+Top"
+  },
+  {
+    "id": "hm-028",
+    "title": "Fine-Knit Cardigan",
+    "brand": "H&M",
+    "category": "cardigan",
+    "price": 24.99,
+    "image_url": "https://images.unsplash.com/photo-1555689502-c4b22b7c5b36?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "fine-knit",
+      "cardigan",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Fine-Knit+Cardigan"
+  },
+  {
+    "id": "hm-029",
+    "title": "Oversized Knit Sweater",
+    "brand": "H&M",
+    "category": "sweater",
+    "price": 29.99,
+    "image_url": "https://images.unsplash.com/photo-1608083825318-7e94b7e0ddca?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "oversized",
+      "knit",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Oversized+Knit+Sweater"
+  },
+  {
+    "id": "hm-030",
+    "title": "Ribbed Turtleneck Sweater",
+    "brand": "H&M",
+    "category": "sweater",
+    "price": 22.99,
+    "image_url": "https://images.unsplash.com/photo-1621072630638-3b56a35b8ef9?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ribbed",
+      "turtleneck",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Ribbed+Turtleneck+Sweater"
+  },
+  {
+    "id": "hm-031",
+    "title": "Oversized Blazer",
+    "brand": "H&M",
+    "category": "jacket",
+    "price": 44.99,
+    "image_url": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "blazer",
+      "oversized",
+      "tailored",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Oversized+Blazer"
+  },
+  {
+    "id": "hm-032",
+    "title": "Denim Jacket",
+    "brand": "H&M",
+    "category": "jacket",
+    "price": 34.99,
+    "image_url": "https://images.unsplash.com/photo-1588099936885-42b5ad5f4b28?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "denim",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Denim+Jacket"
+  },
+  {
+    "id": "hm-033",
+    "title": "Cropped Canvas Jacket",
+    "brand": "H&M",
+    "category": "jacket",
+    "price": 39.99,
+    "image_url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cropped",
+      "canvas",
+      "women"
+    ],
+    "product_url": "https://www2.hm.com/en_us/search-results.html?q=Cropped+Canvas+Jacket"
+  },
+  {
+    "id": "uniqlo-001",
+    "title": "AIRism Cotton Oversized T-Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 14.9,
+    "image_url": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cotton",
+      "oversized",
+      "airism",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=AIRism+Cotton+Oversized+T-Shirt"
+  },
+  {
+    "id": "uniqlo-002",
+    "title": "Linen Blend Short Sleeve Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 29.9,
+    "image_url": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "shirt",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Linen+Blend+Short+Sleeve+Shirt"
+  },
+  {
+    "id": "uniqlo-003",
+    "title": "Ribbed Crew Neck T-Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 12.9,
+    "image_url": "https://images.unsplash.com/photo-1541101767792-f9b2b1c4f127?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ribbed",
+      "crew-neck",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Ribbed+Crew+Neck+T-Shirt"
+  },
+  {
+    "id": "uniqlo-004",
+    "title": "Linen Blend Sleeveless Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 29.9,
+    "image_url": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "sleeveless",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Linen+Blend+Sleeveless+Shirt"
+  },
+  {
+    "id": "uniqlo-005",
+    "title": "Cotton Flare Short Sleeve Top",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://images.unsplash.com/photo-1520367445093-50dc08a59d9d?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cotton",
+      "flare",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Cotton+Flare+Short+Sleeve+Top"
+  },
+  {
+    "id": "uniqlo-006",
+    "title": "Compact Cotton Crew Neck T-Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 9.9,
+    "image_url": "https://images.unsplash.com/photo-1622290317891-476e45ca9fd7?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cotton",
+      "crew-neck",
+      "everyday",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Compact+Cotton+Crew+Neck+T-Shirt"
+  },
+  {
+    "id": "uniqlo-007",
+    "title": "Supima Cotton V-Neck T-Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 14.9,
+    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "supima",
+      "v-neck",
+      "premium",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Supima+Cotton+V-Neck+T-Shirt"
+  },
+  {
+    "id": "uniqlo-008",
+    "title": "Ultra Stretch High Rise Skinny Jeans",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1551232864-3f0890e1777a?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ultra-stretch",
+      "high-waist",
+      "skinny",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Ultra+Stretch+High+Rise+Skinny+Jeans"
+  },
+  {
+    "id": "uniqlo-009",
+    "title": "Regular Fit Straight Jeans",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "straight-fit",
+      "regular",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Regular+Fit+Straight+Jeans"
+  },
+  {
+    "id": "uniqlo-010",
+    "title": "Wide Fit Straight Jeans",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "wide-leg",
+      "straight-fit",
+      "denim",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Wide+Fit+Straight+Jeans"
+  },
+  {
+    "id": "uniqlo-011",
+    "title": "Linen Blend Tapered Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 49.9,
+    "image_url": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "tapered",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Linen+Blend+Tapered+Pants"
+  },
+  {
+    "id": "uniqlo-012",
+    "title": "Comfort Ankle Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ankle",
+      "comfort",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Comfort+Ankle+Pants"
+  },
+  {
+    "id": "uniqlo-013",
+    "title": "Ezy Ankle Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 34.9,
+    "image_url": "https://images.unsplash.com/photo-1634380558788-1e44d63c0c26?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ankle",
+      "stretch",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Ezy+Ankle+Pants"
+  },
+  {
+    "id": "uniqlo-014",
+    "title": "Wide Fit Cropped Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "wide-leg",
+      "cropped",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Wide+Fit+Cropped+Pants"
+  },
+  {
+    "id": "uniqlo-015",
+    "title": "Linen Blend Sleeveless Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1485462537746-965f3b7f9ade?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "sleeveless",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Linen+Blend+Sleeveless+Dress"
+  },
+  {
+    "id": "uniqlo-016",
+    "title": "Ribbed Sleeveless Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 29.9,
+    "image_url": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "ribbed",
+      "sleeveless",
+      "mini",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Ribbed+Sleeveless+Dress"
+  },
+  {
+    "id": "uniqlo-017",
+    "title": "Seersucker Shirt Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 49.9,
+    "image_url": "https://images.unsplash.com/photo-1496747611176-887a3f878dc6?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "seersucker",
+      "shirt-dress",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Seersucker+Shirt+Dress"
+  },
+  {
+    "id": "uniqlo-018",
+    "title": "Merino Crew Neck Sweater",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 49.9,
+    "image_url": "https://images.unsplash.com/photo-1610398752800-82e82f9de4b2?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "merino",
+      "crew-neck",
+      "premium",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Merino+Crew+Neck+Sweater"
+  },
+  {
+    "id": "uniqlo-019",
+    "title": "Cotton Full-Zip Sweatshirt",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 29.9,
+    "image_url": "https://images.unsplash.com/photo-1513171920216-2640b288471b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cotton",
+      "zip",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Cotton+Full-Zip+Sweatshirt"
+  },
+  {
+    "id": "uniqlo-020",
+    "title": "Fluffy Yarn Crew Neck Sweater",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "fluffy",
+      "knit",
+      "cozy",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Fluffy+Yarn+Crew+Neck+Sweater"
+  },
+  {
+    "id": "uniqlo-021",
+    "title": "Cashmere Crew Neck Sweater",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 79.9,
+    "image_url": "https://images.unsplash.com/photo-1608083825318-7e94b7e0ddca?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "cashmere",
+      "crew-neck",
+      "premium",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Cashmere+Crew+Neck+Sweater"
+  },
+  {
+    "id": "uniqlo-022",
+    "title": "3D Knit Cotton Blend Cardigan",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 59.9,
+    "image_url": "https://images.unsplash.com/photo-1555689502-c4b22b7c5b36?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "knit",
+      "cardigan",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=3D+Knit+Cotton+Blend+Cardigan"
+  },
+  {
+    "id": "uniqlo-023",
+    "title": "Long Cardigan",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 49.9,
+    "image_url": "https://images.unsplash.com/photo-1621072630638-3b56a35b8ef9?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "long",
+      "cardigan",
+      "layering",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Long+Cardigan"
+  },
+  {
+    "id": "uniqlo-024",
+    "title": "Light Warm Padded Parka",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 69.9,
+    "image_url": "https://images.unsplash.com/photo-1588099936885-42b5ad5f4b28?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "parka",
+      "padded",
+      "warm",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Light+Warm+Padded+Parka"
+  },
+  {
+    "id": "uniqlo-025",
+    "title": "Linen Blend Jacket",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 59.9,
+    "image_url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "blazer",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Linen+Blend+Jacket"
+  },
+  {
+    "id": "uniqlo-026",
+    "title": "Blocktech Parka",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 89.9,
+    "image_url": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "parka",
+      "waterproof",
+      "functional",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Blocktech+Parka"
+  },
+  {
+    "id": "uniqlo-027",
+    "title": "Fleece Full-Zip Jacket",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "fleece",
+      "zip",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Fleece+Full-Zip+Jacket"
+  },
+  {
+    "id": "uniqlo-028",
+    "title": "Linen Blend Flared Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 34.9,
+    "image_url": "https://images.unsplash.com/photo-1559551409-dadc959f76b8?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "linen",
+      "flare",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Linen+Blend+Flared+Skirt"
+  },
+  {
+    "id": "uniqlo-029",
+    "title": "Pleated Midi Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1594938298603-de1b5af12d9e?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "pleated",
+      "midi",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Pleated+Midi+Skirt"
+  },
+  {
+    "id": "uniqlo-030",
+    "title": "Jersey Flare Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://images.unsplash.com/photo-1526434426615-1abe81efcb0b?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "jersey",
+      "flare",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Jersey+Flare+Skirt"
+  },
+  {
+    "id": "uniqlo-031",
+    "title": "Satin Long Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 39.9,
+    "image_url": "https://images.unsplash.com/photo-1504198458649-f9a6a4ae4438?w=400&q=80&fit=crop&auto=format",
+    "tags": [
+      "satin",
+      "maxi",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/search?q=Satin+Long+Skirt"
+  },
+  {
+    "id": "uniqlo-E484209-000",
+    "title": "Jorts | 13\"",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484209/item/usgoods_63_484209_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484209-000/00"
+  },
+  {
+    "id": "uniqlo-E488781-000",
+    "title": "Denim Culottes",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/488781/item/usgoods_65_488781_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E488781-000/00"
+  },
+  {
+    "id": "uniqlo-E479000-000",
+    "title": "Barrel Jeans",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/479000/item/usgoods_67_479000_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E479000-000/00"
+  },
+  {
+    "id": "uniqlo-E482279-000",
+    "title": "Straight Jeans",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482279/item/usgoods_62_482279_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "straight-fit",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482279-000/00"
+  },
+  {
+    "id": "uniqlo-E483915-000",
+    "title": "Cotton Easy Shorts | Denim",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483915/item/usgoods_65_483915_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "cotton",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E483915-000/00"
+  },
+  {
+    "id": "uniqlo-E488694-000",
+    "title": "Denim Culottes",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/488694/item/usgoods_00_488694_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E488694-000/00"
+  },
+  {
+    "id": "uniqlo-E482280-000",
+    "title": "Barrel Jeans",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482280/item/usgoods_64_482280_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482280-000/00"
+  },
+  {
+    "id": "uniqlo-E484245-000",
+    "title": "Denim Shirt",
+    "brand": "Uniqlo",
+    "category": "jeans",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484245/item/usgoods_63_484245_3x4.jpg",
+    "tags": [
+      "jeans",
+      "denim",
+      "bottoms",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484245-000/00"
+  },
+  {
+    "id": "uniqlo-E474481-000",
+    "title": "Ultra Stretch Active Wide Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/474481/item/usgoods_32_474481_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "wide-leg",
+      "stretch",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E474481-000/00"
+  },
+  {
+    "id": "uniqlo-E473791-000",
+    "title": "Linen Blend Easy Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/473791/item/usgoods_11_473791_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E473791-000/00"
+  },
+  {
+    "id": "uniqlo-E471809-000",
+    "title": "Wide Sweatpants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/471809/item/usgoods_31_471809_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "wide-leg",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E471809-000/00"
+  },
+  {
+    "id": "uniqlo-E479292-000",
+    "title": "Smart Wide Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/479292/item/usgoods_30_479292_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "wide-leg",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E479292-000/00"
+  },
+  {
+    "id": "uniqlo-E484875-000",
+    "title": "Barrel Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 59.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484875/item/usgoods_34_484875_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484875-000/00"
+  },
+  {
+    "id": "uniqlo-E475344-000",
+    "title": "Jersey Barrel Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/475344/item/usgoods_39_475344_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E475344-000/00"
+  },
+  {
+    "id": "uniqlo-E483305-000",
+    "title": "Linen Cotton Tapered Pants",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483305/item/usgoods_32_483305_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "linen",
+      "cotton",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E483305-000/00"
+  },
+  {
+    "id": "uniqlo-E483546-000",
+    "title": "Ultra Stretch Active Leggings",
+    "brand": "Uniqlo",
+    "category": "pants",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483546/item/usgoods_55_483546_3x4.jpg",
+    "tags": [
+      "pants",
+      "trousers",
+      "bottoms",
+      "casual",
+      "stretch",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E483546-000/00"
+  },
+  {
+    "id": "uniqlo-E482836-000",
+    "title": "V-Neck Bra Top",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482836/item/usgoods_33_482836_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482836-000/00"
+  },
+  {
+    "id": "uniqlo-E482195-000",
+    "title": "Ribbed Cropped Bra Top",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482195/item/usgoods_18_482195_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "cropped",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482195-000/00"
+  },
+  {
+    "id": "uniqlo-E485673-000",
+    "title": "Shirring Boat Neck Sleeveless T-Shirt",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485673/item/usgoods_16_485673_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485673-000/00"
+  },
+  {
+    "id": "uniqlo-E482839-000",
+    "title": "Racer Back Bra Top",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482839/item/usgoods_10_482839_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482839-000/00"
+  },
+  {
+    "id": "uniqlo-E485572-000",
+    "title": "Cotton Shell Top",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485572/item/usgoods_19_485572_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "cotton",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485572-000/00"
+  },
+  {
+    "id": "uniqlo-E482199-000",
+    "title": "Ribbed Cropped Bra Top | Ringer",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482199/item/usgoods_58_482199_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "cropped",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482199-000/00"
+  },
+  {
+    "id": "uniqlo-E484226-000",
+    "title": "Front Open Shell Top",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484226/item/usgoods_37_484226_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484226-000/00"
+  },
+  {
+    "id": "uniqlo-E484603-000",
+    "title": "Shirring Bra Camisole",
+    "brand": "Uniqlo",
+    "category": "top",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484603/item/usgoods_34_484603_3x4.jpg",
+    "tags": [
+      "top",
+      "shirt",
+      "casual",
+      "everyday",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484603-000/00"
+  },
+  {
+    "id": "uniqlo-E482286-000",
+    "title": "Tiered Maxi Skirt",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482286/item/usgoods_00_482286_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "maxi",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482286-000/00"
+  },
+  {
+    "id": "uniqlo-E482802-000",
+    "title": "Ribbed Bra Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482802/item/usgoods_05_482802_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482802-000/00"
+  },
+  {
+    "id": "uniqlo-E485446-000",
+    "title": "Linen Blend Camisole Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 59.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485446/item/usgoods_18_485446_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485446-000/00"
+  },
+  {
+    "id": "uniqlo-E482982-000",
+    "title": "Ultra Stretch AIRism Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482982/item/usgoods_38_482982_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "stretch",
+      "airism",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482982-000/00"
+  },
+  {
+    "id": "uniqlo-E484787-000",
+    "title": "Linen Blend Tiered Dress | Stripe",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 59.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484787/item/usgoods_69_484787_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484787-000/00"
+  },
+  {
+    "id": "uniqlo-E483568-000",
+    "title": "Ribbed Bra Dress | Striped",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483568/item/usgoods_38_483568_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E483568-000/00"
+  },
+  {
+    "id": "uniqlo-E482788-000",
+    "title": "Linen Blend Tiered Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 59.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482788/item/usgoods_15_482788_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482788-000/00"
+  },
+  {
+    "id": "uniqlo-E488218-000",
+    "title": "Frill T Dress",
+    "brand": "Uniqlo",
+    "category": "dress",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/488218/item/usgoods_00_488218_3x4.jpg",
+    "tags": [
+      "dress",
+      "one-piece",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E488218-000/00"
+  },
+  {
+    "id": "uniqlo-E483548-000",
+    "title": "Active Flare Tennis Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483548/item/usgoods_61_483548_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "flare",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E483548-000/00"
+  },
+  {
+    "id": "uniqlo-E482291-000",
+    "title": "Seersucker Volume Mini Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482291/item/usgoods_01_482291_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "mini",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482291-000/00"
+  },
+  {
+    "id": "uniqlo-E484707-000",
+    "title": "Shirring Volume Frill Mini Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484707/item/usgoods_34_484707_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "mini",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484707-000/00"
+  },
+  {
+    "id": "uniqlo-E485473-000",
+    "title": "Slit Skort",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485473/item/usgoods_01_485473_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485473-000/00"
+  },
+  {
+    "id": "uniqlo-E480302-000",
+    "title": "Pleated Skort",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/480302/item/usgoods_31_480302_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E480302-000/00"
+  },
+  {
+    "id": "uniqlo-E488089-000",
+    "title": "Shirring Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 59.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/488089/item/usgoods_15_488089_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E488089-000/00"
+  },
+  {
+    "id": "uniqlo-E482285-000",
+    "title": "Linen Blend Tuck Long Skirt",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482285/item/usgoods_41_482285_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "linen",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482285-000/00"
+  },
+  {
+    "id": "uniqlo-E484706-000",
+    "title": "Tiered Maxi Skirt | Printed",
+    "brand": "Uniqlo",
+    "category": "skirt",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484706/item/usgoods_65_484706_3x4.jpg",
+    "tags": [
+      "skirt",
+      "bottoms",
+      "feminine",
+      "maxi",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484706-000/00"
+  },
+  {
+    "id": "uniqlo-E483008-000",
+    "title": "3D Knit Mesh Sweater",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/483008/item/usgoods_14_483008_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E483008-000/00"
+  },
+  {
+    "id": "uniqlo-E485684-000",
+    "title": "Washable Knitted Shirt | Short Sleeve",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485684/item/usgoods_35_485684_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485684-000/00"
+  },
+  {
+    "id": "uniqlo-E476997-000",
+    "title": "Washable Knitted Polo Sweater | Short Sleeve",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/476997/item/usgoods_12_476997_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E476997-000/00"
+  },
+  {
+    "id": "uniqlo-E482979-000",
+    "title": "Boxy Knitted T-Shirt",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 29.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482979/item/usgoods_15_482979_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482979-000/00"
+  },
+  {
+    "id": "uniqlo-E481004-000",
+    "title": "Washable Milano Ribbed Knitted T-Shirt",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/481004/item/usgoods_11_481004_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E481004-000/00"
+  },
+  {
+    "id": "uniqlo-E469410-000",
+    "title": "Merino Sweater",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/469410/item/usgoods_01_469410_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "merino",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E469410-000/00"
+  },
+  {
+    "id": "uniqlo-E469411-000",
+    "title": "Merino Cardigan",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/469411/item/usgoods_01_469411_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "merino",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E469411-000/00"
+  },
+  {
+    "id": "uniqlo-E480414-000",
+    "title": "Washable Knit Ribbed Polo Sweater",
+    "brand": "Uniqlo",
+    "category": "sweater",
+    "price": 19.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/480414/item/usgoods_30_480414_3x4.jpg",
+    "tags": [
+      "sweater",
+      "knitwear",
+      "warm",
+      "casual",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E480414-000/00"
+  },
+  {
+    "id": "uniqlo-E482978-000",
+    "title": "Scalloped Cardigan",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482978/item/usgoods_38_482978_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482978-000/00"
+  },
+  {
+    "id": "uniqlo-E465484-000",
+    "title": "UV Protection Cardigan",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/465484/item/usgoods_10_465484_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E465484-000/00"
+  },
+  {
+    "id": "uniqlo-E485724-000",
+    "title": "Crochet V-Neck Cardigan",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485724/item/usgoods_38_485724_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485724-000/00"
+  },
+  {
+    "id": "uniqlo-E484939-000",
+    "title": "Pointelle Cardigan",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484939/item/usgoods_17_484939_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484939-000/00"
+  },
+  {
+    "id": "uniqlo-E482980-000",
+    "title": "Scalloped V-Neck Sweater | Sleeveless",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/482980/item/usgoods_55_482980_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E482980-000/00"
+  },
+  {
+    "id": "uniqlo-E484505-000",
+    "title": "UV Protection Cardigan | Color Block",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/484505/item/usgoods_69_484505_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E484505-000/00"
+  },
+  {
+    "id": "uniqlo-E485717-000",
+    "title": "Pointelle Cardigan | Printed",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485717/item/usgoods_69_485717_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485717-000/00"
+  },
+  {
+    "id": "uniqlo-E485574-000",
+    "title": "Pointelle Sweater | Short Sleeve",
+    "brand": "Uniqlo",
+    "category": "cardigan",
+    "price": 39.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/485574/item/usgoods_14_485574_3x4.jpg",
+    "tags": [
+      "cardigan",
+      "layering",
+      "knitwear",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E485574-000/00"
+  },
+  {
+    "id": "uniqlo-E479751-000",
+    "title": "PUFFTECH Jacket",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 79.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/479751/item/usgoods_11_479751_3x4.jpg",
+    "tags": [
+      "jacket",
+      "outerwear",
+      "layering",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E479751-000/00"
+  },
+  {
+    "id": "uniqlo-E469871-000",
+    "title": "PUFFTECH Parka",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 89.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/469871/item/usgoods_30_469871_3x4.jpg",
+    "tags": [
+      "jacket",
+      "outerwear",
+      "layering",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E469871-000/00"
+  },
+  {
+    "id": "uniqlo-E478577-000",
+    "title": "Seamless Down Parka",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 179.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/478577/item/usgoods_01_478577_3x4.jpg",
+    "tags": [
+      "jacket",
+      "outerwear",
+      "layering",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E478577-000/00"
+  },
+  {
+    "id": "uniqlo-E478277-000",
+    "title": "Hybrid Down Parka",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 179.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478277/item/goods_31_478277_3x4.jpg",
+    "tags": [
+      "jacket",
+      "outerwear",
+      "layering",
+      "unisex"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E478277-000/00"
+  },
+  {
+    "id": "uniqlo-E478578-001",
+    "title": "Seamless Down Short Jacket | Checked",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/WesternCommon/imagesgoods/478578001/item/goods_07_478578001_3x4.jpg",
+    "tags": [
+      "jacket",
+      "outerwear",
+      "layering",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E478578-001/00"
+  },
+  {
+    "id": "uniqlo-E478578-000",
+    "title": "Seamless Down Short Jacket",
+    "brand": "Uniqlo",
+    "category": "jacket",
+    "price": 49.9,
+    "image_url": "https://image.uniqlo.com/UQ/ST3/us/imagesgoods/478578/item/usgoods_00_478578_3x4.jpg",
+    "tags": [
+      "jacket",
+      "outerwear",
+      "layering",
+      "women"
+    ],
+    "product_url": "https://www.uniqlo.com/us/en/products/E478578-000/00"
+  }
+]
