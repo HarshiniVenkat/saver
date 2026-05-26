@@ -9,15 +9,114 @@ The system has three parts:
 - A local FastAPI backend that accepts a product query and returns ranked cheaper alternatives
 - A pre-built SQLite dataset of 159 curated fashion products across Anthropologie, H&M, and Uniqlo
 
-Supported sites where Saver activates: Anthropologie, H&M, Uniqlo, Zara, Free People, Madewell, Urban Outfitters, ASOS, The Reformation, Nordstrom.
+The extension activates on 10 fashion sites. Three have dedicated extractors and database entries; the other seven use the generic JSON-LD extractor and will detect products but return fewer or no alternatives (the database only contains Anthropologie, H&M, and Uniqlo products):
+
+| Site | Dedicated extractor | In database |
+|---|---|---|
+| Anthropologie | ✅ | ✅ curated sample data |
+| H&M | ✅ | ✅ curated sample data |
+| Uniqlo | ✅ | ✅ live-scraped via undocumented API |
+| Zara | ❌ generic JSON-LD | ❌ bot-blocked during build |
+| Free People | ❌ generic JSON-LD | ❌ |
+| Madewell | ❌ generic JSON-LD | ❌ |
+| Urban Outfitters | ❌ generic JSON-LD | ❌ |
+| ASOS | ❌ generic JSON-LD | ❌ |
+| The Reformation | ❌ generic JSON-LD | ❌ |
+| Nordstrom | ❌ generic JSON-LD | ❌ |
 
 ---
 
 ## Why This Problem
 
-Fashion is a domain where the same type of garment — a linen midi dress, high-waist wide-leg jeans — exists at radically different price points across dozens of brands. The gap between a $168 Anthropologie dress and a $35 H&M equivalent is often just brand markup, not quality. That gap is exploitable through product matching, and it's something a browser extension can surface at exactly the right moment: while the user is already looking at the expensive version.
+Fashion is a domain where the same type of garment — a linen midi dress, high-waist wide-leg jeans — exists at radically different price points across dozens of brands. The gap between a $168 Anthropologie dress and a $35 H&M equivalent is often just brand markup, not quality. For this purpose, I use phia and I love their browser extension. I decided it would be a fun project to reverse-engineer this API.
 
-The API reverse-engineering angle made it interesting. Most fashion sites don't expose a public search API, so the first challenge was finding exploitable undocumented endpoints.
+Most fashion sites don't expose a public search API, so the first challenge was finding exploitable undocumented endpoints.
+
+
+## Data Sources
+
+The 159-product database is assembled from two distinct pipelines:
+
+**Anthropologie and H&M — curated sample data (`generate_sample.py`)**
+Hand-authored realistic products with names and price points that match what these brands actually sell (Anthropologie: $48–$188, H&M: $12–$49). Images are stable Unsplash photo URLs grouped by category. These are not live-scraped — the data is static seed data. Bot protection on both sites (DataDome on Anthropologie, Cloudflare on H&M) made reliable automated scraping infeasible within the time constraint.
+
+**Uniqlo — live-scraped via undocumented REST API (`scrape_uniqlo.py`)**
+Uniqlo exposes a public but undocumented product search endpoint discovered by inspecting XHR requests on their site:
+```
+GET https://www.uniqlo.com/us/api/commerce/v5/en/products?q=jeans+women&limit=20
+```
+No authentication required. Returns structured JSON with real product names, prices, image URLs, and color/size data. Scraped across 8 category search terms (~8 products each, ~64 total Uniqlo products in the DB). The 400ms delay between requests avoids rate limiting.
+
+This is the "reverse-engineered undocumented API" at the core of the task brief.
+
+## API Endpoints
+
+### Saver Backend (`http://127.0.0.1:8000`)
+
+**`GET /`**
+Health ping. Returns `{ "service": "Saver API", "status": "ok", "docs": "/docs" }`.
+
+**`GET /health`**
+```json
+{ "status": "ok", "products_count": 159 }
+```
+Used by reviewers to verify the database loaded correctly.
+
+**`POST /search`**
+The core endpoint. Called by the extension when the panel opens.
+
+Request body:
+```json
+{
+  "title": "High-Rise Wide-Leg Jeans",
+  "brand": "Anthropologie",
+  "price": 120.00,
+  "category": "jeans",
+  "image_url": "https://...",
+  "tags": ["jeans", "high-waist", "wide-leg", "denim"]
+}
+```
+
+Response:
+```json
+{
+  "query_title": "High-Rise Wide-Leg Jeans",
+  "query_price": 120.00,
+  "results": [
+    {
+      "id": "uniqlo-E482279-000",
+      "title": "Wide-Fit Jeans",
+      "brand": "Uniqlo",
+      "category": "jeans",
+      "price": 39.90,
+      "image_url": "https://...",
+      "product_url": "https://www.uniqlo.com/us/en/products/E482279-000/00",
+      "tags": ["jeans", "wide-leg", "denim"],
+      "similarity_score": 0.821,
+      "savings": 80.10
+    }
+  ]
+}
+```
+
+Returns up to 8 results, ranked by `0.7 × title_similarity + 0.3 × tag_overlap`, filtered to `price < query_price` and same category. FastAPI auto-generates interactive docs at `/docs`.
+
+---
+
+### Uniqlo Undocumented API (data collection only)
+
+Discovered by inspecting XHR requests on `uniqlo.com/us`. Used only during dataset generation — never called at runtime by the extension.
+
+**`GET https://www.uniqlo.com/us/api/commerce/v5/en/products`**
+
+Key query params:
+| Param | Example | Notes |
+|---|---|---|
+| `q` | `jeans women` | Keyword search |
+| `limit` | `20` | Results per page |
+| `offset` | `0` | Pagination offset |
+
+No authentication required. Returns JSON with `result.items[]`, each containing `name`, `prices.base.value`, `images.main`, `productId`, and `genderName`.
 
 ---
 
